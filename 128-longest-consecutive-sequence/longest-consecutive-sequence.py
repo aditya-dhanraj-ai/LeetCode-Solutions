@@ -7,5 +7,7 @@ class Solution:
                 length=1
                 while num + length in num_set:
                     length+=1
-                longest=max(longest,length)
+                longest=max(length,longest)
         return longest
+        
+        
