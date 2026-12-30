@@ -9,4 +9,5 @@ class Solution:
             if need in count:
                 result+=count[need]
             count[prefix]=count.get(prefix,0)+1
-        return result
+        return result 
+        
