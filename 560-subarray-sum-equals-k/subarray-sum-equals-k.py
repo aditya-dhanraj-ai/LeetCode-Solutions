@@ -4,8 +4,8 @@ class Solution:
         prefix=0
         result=0
         for num in nums:
-            prefix += num
-            need=prefix - k
+            prefix+=num
+            need=prefix-k
             if need in count:
                 result+=count[need]
             count[prefix]=count.get(prefix,0)+1
